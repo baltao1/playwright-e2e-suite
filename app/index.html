@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Board</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="board">
+      <h1>Task Board</h1>
+
+      <form id="new-task-form" class="new-task">
+        <input
+          id="new-task-input"
+          data-testid="new-task-input"
+          type="text"
+          placeholder="What needs doing?"
+          autocomplete="off"
+        />
+        <button type="submit" data-testid="add-task">Add</button>
+      </form>
+
+      <section class="filters" data-testid="filters">
+        <button data-testid="filter-all" class="filter active" data-filter="all">All</button>
+        <button data-testid="filter-active" class="filter" data-filter="active">Active</button>
+        <button data-testid="filter-completed" class="filter" data-filter="completed">Completed</button>
+      </section>
+
+      <ul id="task-list" data-testid="task-list"></ul>
+
+      <footer class="board-footer">
+        <span data-testid="remaining-count">0 tasks left</span>
+        <button data-testid="clear-completed" class="link">Clear completed</button>
+      </footer>
+
+      <p id="empty-state" data-testid="empty-state" hidden>No tasks yet — add one above.</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

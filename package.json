@@ -1,0 +1,24 @@
+{
+  "name": "playwright-e2e-suite",
+  "version": "1.0.0",
+  "description": "Cross-browser end-to-end tests with Playwright using the Page Object Model, against a self-contained web app. Auto-starts its own server and runs on Chromium, Firefox and WebKit in CI.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "sdet",
+    "playwright",
+    "e2e",
+    "page-object-model",
+    "cross-browser",
+    "ui-automation"
+  ],
+  "author": "Akash Chauhan",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}
